@@ -230,12 +230,7 @@ window.YJ_DATA = {
 
   menus: [
     { brand: "La Negra", title: "Menú Ilustrado La Negra", sub: "Arte editorial + logo", format: "Menú", file: "assets/works/lanegra-menu.jpg", logo: "assets/logos/logo-la-negra.jpg", logoBg: "cream", wide: true },
-    { brand: "Ohana Pizzas", title: "Menú Oficial Ohana", sub: "Normales, Combos y Bordes", format: "Menú", file: "assets/works/ohana-menu.jpg" },
-    { brand: "La Subestación", title: "Menú La Subestación", sub: "Hotdogs, Burgers y Extras", format: "Menú", file: "assets/works/sub-menu.jpg" },
     { brand: "Sabor Chiclayano", title: "Menú Cocina Peruana", sub: "Diagramación + logo oficial", format: "Menú", file: "assets/works/sabor-menu.jpg", logo: "assets/logos/logo-sabor-chiclayano.jpg", logoBg: "light" },
-    { brand: "Moto Burger", title: "Menú Estilo Amarillo", sub: "Carta completa", format: "Menú", file: "assets/works/moto-menu-1.jpg" },
-    { brand: "Moto Burger", title: "Menú Estilo Rojo", sub: "Carta completa", format: "Menú", file: "assets/works/moto-menu-2.jpg" },
-    { brand: "El Punto Criollo", title: "Menú El Punto Criollo", sub: "Parrillas y bebidas + logo", format: "Menú", file: "assets/works/criollo-menu.jpg", logo: "assets/logos/logo-punto-criollo.jpg", logoBg: "light" },
     { brand: "ES Grill", title: "Menú Entradas & Cachapas", sub: "Página 1", format: "Menú", file: "assets/works/menu-esgrill-1.jpg" },
     { brand: "ES Grill", title: "Menú Bebidas & Cócteles", sub: "Página 4", format: "Menú", file: "assets/works/menu-esgrill-4.jpg" },
     { brand: "Food Map", title: "Carta Hamburguesas & Snacks", sub: "Menú impreso y digital", format: "Menú", file: "assets/works/menu-map.jpg" }

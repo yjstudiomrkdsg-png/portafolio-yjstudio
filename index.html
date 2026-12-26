@@ -2,7 +2,7 @@
 <html lang="es" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>YJstudio — Portafolio 2026 | Jesús A. Medina M.</title>
   <meta name="description" content="Portafolio creativo de YJstudio (@yjstudio.smm) — Jesús Antonio Medina Muñoz. Diseño gráfico, marcas, menús, ropa, avisos, logotipos, web e IA desde Cumaná, Venezuela." />
 
@@ -23,8 +23,15 @@
             electric: "#007AFF",
             electricLight: "#3DA0FF"
           },
+          screens: {
+            sm: "640px",
+            md: "768px",
+            lg: "1024px",
+            xl: "1280px",
+            "2xl": "1536px"
+          },
           fontFamily: {
-            display: ["Montserrat", "sans-serif"],
+            display: ["Vogie", "Montserrat", "sans-serif"],
             script: ["Pinyon Script", "cursive"],
             vogie: ["Vogie", "sans-serif"],
             sans: ["Inter", "sans-serif"],
@@ -957,7 +964,7 @@ function App() {
           <SectionHeader
             index="03 // CARTA & EDITORIAL"
             titleParts={<>Menús <span className="script-accent text-[1.45em]">F</span>ísicos &amp; Digitales</>}
-            desc="Todos los menús reunidos en un solo lugar: La Negra, Ohana Pizzas, La Subestación, Sabor Chiclayano, Moto Burger, El Punto Criollo, ES Grill y Food Map."
+            desc="Menús de La Negra, Sabor Chiclayano, ES Grill y Food Map. Los de clientes destacados aparecen en sus proyectos para evitar repetir diseños."
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {DATA.menus.map((item, i) => (
