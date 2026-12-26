@@ -6,7 +6,7 @@
   <title>YJstudio — Portafolio 2026 | Jesús A. Medina M.</title>
   <meta name="description" content="Portafolio creativo de YJstudio (@yjstudio.smm) — Jesús Antonio Medina Muñoz. Diseño gráfico, marcas, menús, ropa, avisos, logotipos, web e IA desde Cumaná, Venezuela." />
 
-  <!-- Fonts: Montserrat + Pinyon Script (elegante cursiva de alto contraste) + Space Mono + Inter -->
+  <!-- Fonts: Inter + Space Mono; Vogie is bundled locally for display typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800;900&family=Pinyon+Script&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -26,6 +26,7 @@
           fontFamily: {
             display: ["Montserrat", "sans-serif"],
             script: ["Pinyon Script", "cursive"],
+            vogie: ["Vogie", "sans-serif"],
             sans: ["Inter", "sans-serif"],
             mono: ["Space Mono", "monospace"]
           }
@@ -41,6 +42,14 @@
   <script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
   <style>
+    @font-face {
+      font-family: "Vogie";
+      src: url("assets/fonts/Vogie-BlackExpanded.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 900;
+      font-display: swap;
+    }
+
     html, body {
       background: #0A0A0A;
       color: #F5F7FA;
@@ -525,13 +534,13 @@ function App() {
 
       {/* Textos gigantes muy opacos moviéndose al fondo */}
       <div className="fixed inset-x-0 top-[20vh] z-0 pointer-events-none overflow-hidden select-none opacity-[0.032]">
-        <div className="flex gap-20 whitespace-nowrap w-max animate-marquee-l font-display font-black text-[12vw] tracking-tighter">
+        <div className="flex gap-20 whitespace-nowrap w-max animate-marquee-l font-vogie font-black text-[12vw] tracking-tighter">
           <span>YJSTUDIO</span><span>PORTAFOLIO</span><span>DESIGN</span><span>BRANDING</span><span>WEB &amp; IA</span>
           <span>YJSTUDIO</span><span>PORTAFOLIO</span><span>DESIGN</span><span>BRANDING</span><span>WEB &amp; IA</span>
         </div>
       </div>
       <div className="fixed inset-x-0 bottom-[14vh] z-0 pointer-events-none overflow-hidden select-none opacity-[0.03]">
-        <div className="flex gap-20 whitespace-nowrap w-max animate-marquee-r font-display font-black text-[11vw] tracking-tighter" style={{ WebkitTextStroke: "2px #007AFF", color: "transparent" }}>
+        <div className="flex gap-20 whitespace-nowrap w-max animate-marquee-r font-vogie font-black text-[11vw] tracking-tighter" style={{ WebkitTextStroke: "2px #007AFF", color: "transparent" }}>
           <span>CREATIVE STUDIO</span><span>LOGOTIPOS</span><span>TEXTILES</span><span>REDES SOCIALES</span>
           <span>CREATIVE STUDIO</span><span>LOGOTIPOS</span><span>TEXTILES</span><span>REDES SOCIALES</span>
         </div>
@@ -547,7 +556,7 @@ function App() {
           <img
             src="assets/brand/yjstudio-white.png"
             alt="yjstudio"
-            className="h-8 sm:h-7 w-auto drop-shadow-[0_0_16px_rgba(0,122,255,0.45)]"
+            className="w-[70vw] max-w-[17rem] h-auto sm:h-7 sm:w-auto sm:max-w-none drop-shadow-[0_0_16px_rgba(0,122,255,0.45)]"
           />
         </a>
 
@@ -648,13 +657,13 @@ function App() {
                 initial={{ opacity: 0, y: 28 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.75, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-                className="relative inline-block px-3 sm:px-6 pt-5 pb-3 border border-electric/50 bg-electric/[0.04] mb-7"
+                className="relative block w-full px-3 sm:inline-block sm:w-auto sm:px-6 pt-5 pb-3 border border-electric/50 bg-electric/[0.04] mb-7"
               >
                 <Corners />
                 <span className="absolute -top-5 left-0 font-mono text-[10px] tracking-[0.14em] text-electricLight">
                   LAYER_01 · YJSTUDIO_PORTAFOLIO.PSD
                 </span>
-                <h1 className="font-display font-black tracking-[-0.045em] leading-none whitespace-nowrap text-[clamp(2.9rem,13vw,3.2rem)] sm:text-[clamp(2.8rem,7.8vw,7rem)]">
+                <h1 className="font-vogie font-black tracking-[-0.04em] leading-none w-full text-center whitespace-nowrap text-[clamp(2.7rem,calc(22.5vw_-_18px),4.4rem)] sm:w-auto sm:text-left sm:text-[clamp(2.8rem,7.8vw,7rem)]">
                   <span className="bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">Porta</span>
                   <span className="script-accent text-[1.48em] -mx-[0.04em] translate-y-[0.08em]">f</span>
                   <span className="bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">olio</span>
