@@ -872,7 +872,7 @@ function App() {
                     )}
                   </div>
 
-                  <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {list.map((w, i) => (
                       <BentoCard
                         key={w.file + i}
@@ -899,7 +899,7 @@ function App() {
             titleParts={<>Menús <span className="script-accent text-[1.45em]">F</span>ísicos &amp; Digitales</>}
             desc="Todos los menús reunidos en un solo lugar: La Negra, Ohana Pizzas, La Subestación, Sabor Chiclayano, Moto Burger, El Punto Criollo, ES Grill y Food Map."
           />
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {DATA.menus.map((item, i) => (
               <BentoCard key={item.file} item={item} index={i} onHover={hoverCard} onLeave={leaveCard} onOpen={() => openModal(DATA.menus, i)} />
             ))}
@@ -916,7 +916,7 @@ function App() {
             titleParts={<>Ropa &amp; <span className="script-accent text-[1.45em]">P</span>rendas</>}
             desc="Uniformes deportivos, franelas full print, promociones estudiantiles y mockups listos para producción."
           />
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {DATA.ropa.map((item, i) => (
               <BentoCard key={item.file} item={item} index={i} onHover={hoverCard} onLeave={leaveCard} onOpen={() => openModal(DATA.ropa, i)} />
             ))}
@@ -932,7 +932,7 @@ function App() {
             titleParts={<>Avisos &amp; <span className="script-accent text-[1.45em]">E</span>xterior</>}
             desc="Pendones verticales, banderines, impresión en lona, stickers por m² y murales decorativos en vinil."
           />
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {DATA.avisos.map((item, i) => (
               <BentoCard key={item.file} item={item} index={i} onHover={hoverCard} onLeave={leaveCard} onOpen={() => openModal(DATA.avisos, i)} />
             ))}
@@ -948,7 +948,7 @@ function App() {
             titleParts={<>Otros <span className="script-accent text-[1.45em]">T</span>rabajos</>}
             desc="Amplia colección de flyers, invitaciones, carruseles y campañas comerciales — incluyendo El Castillo de la Pizza, Punto Fresco, UNEFM Games y DKIG Auto Parts."
           />
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {DATA.otros.map((item, i) => (
               <BentoCard key={item.file + i} item={item} index={i} onHover={hoverCard} onLeave={leaveCard} onOpen={() => openModal(DATA.otros, i)} />
             ))}
